@@ -24,7 +24,8 @@ Para ejecutar este proyecto, sigue estos pasos:
 
 ### Abrir en Google Sheets
 
-[📊 Abrir archivo en Google Sheets]([PEGA_AQUI_TU_ENLACE](https://docs.google.com/spreadsheets/d/1x02ze8C-kgOJwwDtCx8ATpEl8xtf0zlu/edit?usp=sharing&ouid=114184772412175238273&rtpof=true&sd=true))
+[📊 Abrir archivo Excel](https://docs.google.com/spreadsheets/d/1x02ze8C-kgOJwwDtCx8ATpEl8xtf0zlu/edit?usp=sharing&ouid=114184772412175238273&rtpof=true&sd=true)
+
 ## Guía de reproducción
 
 Para reproducir el análisis de este proyecto, sigue los siguientes pasos:
