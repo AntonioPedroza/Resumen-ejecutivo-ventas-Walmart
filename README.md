@@ -6,13 +6,13 @@ Tablas de lookup: raw_departamento → columnas: dept, nombre_dept.
                   raw_tiendas → columnas: tienda, tipo (A/B/C), tamaño.
                   
 **Etapas del análisis**
-Paso 1: Limpieza de datos
-Paso 2: Enriquecimiento
-Paso 3: Resumen con tablas dinámicas
-Paso 4: Dashboard
-Paso 5: Resumen ejecutivo
-Paso 6: QA (Quality Assurance)
-Paso 7: Insight Ejecutivo para Stakeholders
+- Paso 1: Limpieza de datos
+- Paso 2: Enriquecimiento
+- Paso 3: Resumen con tablas dinámicas
+- Paso 4: Dashboard
+- Paso 5: Resumen ejecutivo
+- Paso 6: QA (Quality Assurance)
+- Paso 7: Insight Ejecutivo para Stakeholders
 
 
 ### Abrir en Google Sheets
