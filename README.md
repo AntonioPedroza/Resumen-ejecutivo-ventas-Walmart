@@ -14,13 +14,6 @@ Paso 5: Resumen ejecutivo
 Paso 6: QA (Quality Assurance)
 Paso 7: Insight Ejecutivo para Stakeholders
 
-## Cómo ejecutar el proyecto
-
-Para ejecutar este proyecto, sigue estos pasos:
-
-1. Abre el notebook utilizando Google Colab.
-2. Selecciona la opción Entorno de ejecución.
-3. Haz clic en Ejecutar todas.
 
 ### Abrir en Google Sheets
 
