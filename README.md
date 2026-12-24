@@ -24,6 +24,5 @@ Paso 7: Insight Ejecutivo para Stakeholders
 Para reproducir el análisis de este proyecto, sigue los siguientes pasos:
 
 1. Accede al repositorio de GitHub.
-2. Abre el notebook mediante el botón **Open in Colab**.
-3. Una vez abierto el notebook en Google Colab, verifica que los archivos de datos necesarios estén disponibles.
-4. Ejecuta las celdas del notebook en orden, desde la primera hasta la última.
+2. Abre el notebook mediante el botón **Abrir archivo Excel**.
+
